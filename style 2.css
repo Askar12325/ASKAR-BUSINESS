@@ -1,0 +1,72 @@
+body{
+    margin: 0;
+    font-family: Arial,sans-serif;
+}
+header{
+    background-image: url(shop.jpg);
+    background-size: cover;
+    background-position: center;
+    color: white;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+nav{
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+nav ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+nav ul li{
+    margin-left: 20px;
+}
+nav ul li a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+header content{
+    max-width: 600px;
+}
+header content h1{
+    font-size: 60px;
+    margin: 0;
+}
+header content p{
+    font-size: 30px;
+    margin: 20px 0;
+}
+.btc{
+    background-color: blue;
+    color: white;
+    padding: 20px 10px;
+    display: inline-block;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+.btc.hover{
+    background-color: blue;
+}
+section{
+    padding: 60px 20px;
+    text-align: center;
+}
+section h2{
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+section p{
+    font-size: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
